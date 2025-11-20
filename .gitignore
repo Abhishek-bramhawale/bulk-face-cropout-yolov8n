@@ -1,0 +1,3 @@
+# Exclude all files in input_images and output_images folders
+input_images/
+output_images/
